@@ -2,7 +2,7 @@
 
 AI Engineer based in Berlin. I build production LLM agent systems — voice and chat agents, RAG pipelines, and the retrieval and orchestration plumbing that makes them reliable in the wild.
 
-Currently building applied LLM systems in production. Off-hours I write about system design and turn research ideas — diffusion, clustering, rare-event learning — into small, readable repos.
+Currently building applied LLM systems in production and doing some independent research.
 
 ### Selected work
 
